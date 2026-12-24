@@ -382,6 +382,7 @@ export declare const Multimedia: Icon;
 export declare const Multiple: Icon;
 export declare const Music: Icon;
 export declare const Mysql: Icon;
+export declare const Nano: Icon;
 export declare const Navigate: Icon;
 export declare const NetworkDrive: Icon;
 export declare const Network: Icon;

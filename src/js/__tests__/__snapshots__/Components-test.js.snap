@@ -1483,6 +1483,10 @@ exports[`Components loads 1`] = `
     "$$typeof": Symbol(react.forward_ref),
     "render": [Function],
   },
+  "Nano": {
+    "$$typeof": Symbol(react.forward_ref),
+    "render": [Function],
+  },
   "Navigate": {
     "$$typeof": Symbol(react.forward_ref),
     "render": [Function],

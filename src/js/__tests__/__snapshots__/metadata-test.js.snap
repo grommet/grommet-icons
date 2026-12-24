@@ -2326,6 +2326,15 @@ exports[`metadata 1`] = `
     "logo",
     "storage",
   ],
+  "Nano": [
+    "coin",
+    "currency",
+    "finance",
+    "pay",
+    "money",
+    "wallet",
+    "xno",
+  ],
   "Navigate": [
     "guide",
     "road",

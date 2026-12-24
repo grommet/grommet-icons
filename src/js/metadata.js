@@ -761,6 +761,7 @@ export default {
   Multiple: ['cascade', 'repeat', 'stack', 'steps'],
   Music: ['audio', 'notes', 'sound', 'play'],
   Mysql: ['database', 'logo', 'storage'],
+  Nano: ['coin', 'currency', 'finance', 'pay', 'money', 'wallet', 'xno'],
   Navigate: ['guide', 'road', 'sign', 'street', 'way'],
   Network: ['media', 'connection', 'divergence', 'fork', 'branch'],
   NetworkDrive: [

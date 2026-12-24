@@ -370,6 +370,7 @@ export * from './Multimedia';
 export * from './Multiple';
 export * from './Music';
 export * from './Mysql';
+export * from './Nano';
 export * from './Navigate';
 export * from './NetworkDrive';
 export * from './Network';
